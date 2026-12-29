@@ -1,0 +1,22 @@
+FRUIT & VEGETABLE PRICE ANALYSIS AND FORECASTING
+
+PROJECT OVERVIEW
+Analysed farm and retail prices for 22 fruit and vegetable products from October 1999 to May 2019, investigating price trends, relationships, seasonality and future patterns.
+
+DATA CLEANING
+Processed 15,766 observations by converting prices to numeric values, removing duplicates and conflicting records, treating zero prices as missing, and excluding five extreme observations using the IQR method.
+
+STATISTICAL ANALYSIS
+Used descriptive statistics, Pearson correlations and linear regression. Farm and retail prices showed positive, statistically significant relationships across all 22 products. R² ranged from 0.081 for Green Leaf Lettuce to 0.865 for Oranges.
+
+SEASONALITY & FORECASTING
+Examined seasonal patterns using monthly indices and regression models. Applied different forecasting approaches according to data availability and diagnostics:
+- 9 products: ARIMA models.
+- 3 products: STL decomposition.
+- 10 products: Seasonal regression with Fourier terms.
+
+KEY FINDINGS
+Farm and retail prices were positively associated across all products, while seasonal patterns varied by product. Different forecasting methods were required to accommodate differences in data coverage and time-series characteristics.
+
+LIMITATIONS
+Missing observations, uneven reporting, possible autocorrelation and the assumption that zero prices represented unavailable data may affect results. Prices were not inflation-adjusted, and forecasts should be interpreted as estimates rather than certain outcomes.
